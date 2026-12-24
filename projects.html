@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="fr" data-bs-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Événements, campagnes et initiatives de Prestige."
+    />
+    <title>Projets | Prestige</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8D%BA%3C/text%3E%3C/svg%3E"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top scrolled">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">PRESTIGE<span>.</span></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-label="Menu" aria-controls="navbarNav" aria-expanded="false"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto me-4">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Accueil</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">À propos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="services.html">Services</a>
+            </li>
+            <li class="nav-item">
+              <a aria-current="page" class="nav-link active" href="projects.html">Projets</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Changer de thème"
+          >
+            <i class="bi bi-moon-fill" id="themeIcon"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <section class="page-header projects-header">
+      <div class="container">
+        <span class="section-tag">Portfolio</span>
+        <h1 class="page-title">Nos réalisations</h1>
+        <p class="page-subtitle">
+          Événements, campagnes et actions auprès des communautés
+        </p>
+      </div>
+    </section>
+
+    <section class="filter-section" aria-label="Rechercher et filtrer les projets">
+      <div class="container">
+        <div class="project-tools">
+          <div class="filter-buttons" role="group" aria-label="Catégorie">
+            <button class="filter-btn active" data-filter="all" aria-pressed="true">Tous</button>
+            <button class="filter-btn" data-filter="evenement" aria-pressed="false">Événements</button>
+            <button class="filter-btn" data-filter="campagne" aria-pressed="false">Campagnes</button>
+            <button class="filter-btn" data-filter="communaute" aria-pressed="false">Communauté</button>
+          </div>
+          <label class="project-search">
+            <i class="bi bi-search" aria-hidden="true"></i>
+            <input type="search" id="projectSearch" placeholder="Rechercher…" aria-label="Rechercher un projet" />
+          </label>
+          <button id="onlyFavorites" type="button" class="filter-btn" aria-pressed="false">
+            <i class="bi bi-heart-fill" aria-hidden="true"></i> Favoris (<span id="favoriteCount">0</span>)
+          </button>
+        </div>
+        <div class="project-summary">
+          <span id="projectCount" role="status"></span>
+          <button id="clearFilters" type="button" hidden>Tout afficher</button>
+        </div>
+        <p id="storageWarning" role="status" hidden>Stockage indisponible. Les favoris restent disponibles sur cette page uniquement.</p>
+      </div>
+    </section>
+
+    <section class="projects-page">
+      <div class="container">
+
+        <div class="row g-4" id="projectsGrid">
+          <div class="col-lg-4 col-md-6" data-id="musique" data-category="evenement">
+            <div class="project-card">
+              <div class="project-image">
+                <button type="button" class="favorite" aria-pressed="false" aria-label="Favori">
+                  <i class="bi bi-heart" aria-hidden="true"></i>
+                </button>
+                <img
+                  src="images/projet1.jpg"
+                  alt="Soirées musicales"
+                  onerror="this.style.display = 'none'"
+                />
+                <div class="project-overlay">
+                  <span class="project-tag">Événement</span>
+                </div>
+              </div>
+              <div class="project-content">
+                <h2>Soirées musicales</h2>
+                <p>
+                  Partenariats avec des artistes et des salles pour animer la
+                  scène musicale.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6" data-id="carnaval" data-category="evenement">
+            <div class="project-card">
+              <div class="project-image">
+                <button type="button" class="favorite" aria-pressed="false" aria-label="Favori">
+                  <i class="bi bi-heart" aria-hidden="true"></i>
+                </button>
+                <img
+                  src="images/projet2.jpg"
+                  alt="Carnaval"
+                  onerror="this.style.display = 'none'"
+                />
+                <div class="project-overlay">
+                  <span class="project-tag">Événement</span>
+                </div>
+              </div>
+              <div class="project-content">
+                <h2>Carnaval</h2>
+                <p>
+                  Une présence de la marque pendant les festivités du carnaval.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6" data-id="fierte" data-category="campagne">
+            <div class="project-card">
+              <div class="project-image">
+                <button type="button" class="favorite" aria-pressed="false" aria-label="Favori">
+                  <i class="bi bi-heart" aria-hidden="true"></i>
+                </button>
+                <img
+                  src="images/projet3.jpg"
+                  alt="Fierté haïtienne"
+                  onerror="this.style.display = 'none'"
+                />
+                <div class="project-overlay">
+                  <span class="project-tag">Campagne</span>
+                </div>
+              </div>
+              <div class="project-content">
+                <h2>Fierté haïtienne</h2>
+                <p>
+                  Une campagne qui célèbre la culture et les couleurs du pays.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6" data-id="promotions" data-category="campagne">
+            <div class="project-card">
+              <div class="project-image">
+                <button type="button" class="favorite" aria-pressed="false" aria-label="Favori">
+                  <i class="bi bi-heart" aria-hidden="true"></i>
+                </button>
+                <img
+                  src="images/projet4.png"
+                  alt="Promotions en points de vente"
+                  onerror="this.style.display = 'none'"
+                />
+                <div class="project-overlay">
+                  <span class="project-tag">Campagne</span>
+                </div>
+              </div>
+              <div class="project-content">
+                <h2>Promotions en points de vente</h2>
+                <p>Animations et offres chez les revendeurs partenaires.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6" data-id="prevention" data-category="communaute">
+            <div class="project-card">
+              <div class="project-image">
+                <button type="button" class="favorite" aria-pressed="false" aria-label="Favori">
+                  <i class="bi bi-heart" aria-hidden="true"></i>
+                </button>
+                <img
+                  src="images/projet5.png"
+                  alt="Consommation responsable"
+                  onerror="this.style.display = 'none'"
+                />
+                <div class="project-overlay">
+                  <span class="project-tag">Communauté</span>
+                </div>
+              </div>
+              <div class="project-content">
+                <h2>Consommation responsable</h2>
+                <p>
+                  Sensibilisation à la modération et à ne pas conduire après
+                  avoir bu.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6" data-id="soutien" data-category="communaute">
+            <div class="project-card">
+              <div class="project-image">
+                <button type="button" class="favorite" aria-pressed="false" aria-label="Favori">
+                  <i class="bi bi-heart" aria-hidden="true"></i>
+                </button>
+                <img
+                  src="images/projet6.png"
+                  alt="Soutien local"
+                  onerror="this.style.display = 'none'"
+                />
+                <div class="project-overlay">
+                  <span class="project-tag">Communauté</span>
+                </div>
+              </div>
+              <div class="project-content">
+                <h2>Soutien local</h2>
+                <p>Appui à des initiatives locales et aux producteurs.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-section">
+      <div class="container">
+        <div class="row text-center g-4">
+          <div class="col-md-4 stat-card">
+            <h3>1973</h3>
+            <p>Création de la BRANA</p>
+          </div>
+          <div class="col-md-4 stat-card">
+            <h3>1976</h3>
+            <p>Lancement de Prestige</p>
+          </div>
+          <div class="col-md-4 stat-card">
+            <h3>2005</h3>
+            <p>Début de l'export</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="footer-brand">PRESTIGE<span>.</span></div>
+            <p class="footer-text">
+              La bière emblématique d'Haïti, brassée à Port-au-Prince par la
+              Brasserie Nationale d'Haïti (BRANA).
+            </p>
+          </div>
+          <div class="col-lg-2 col-md-4">
+            <h6 class="footer-title">Navigation</h6>
+            <ul class="footer-links">
+              <li><a href="index.html">Accueil</a></li>
+              <li><a href="about.html">À propos</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="projects.html">Projets</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-4">
+            <h6 class="footer-title">Nos services</h6>
+            <ul class="footer-links">
+              <li><a href="services.html">Production</a></li>
+              <li><a href="services.html">Distribution</a></li>
+              <li><a href="services.html">Événements</a></li>
+              <li><a href="services.html">Export</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-4">
+            <h6 class="footer-title">Contact</h6>
+            <ul class="footer-links">
+              <li><i class="bi bi-geo-alt me-2"></i>Port-au-Prince, Haïti</li>
+              <li>
+                <i class="bi bi-globe me-2"></i
+                ><a href="https://www.brana.ht" target="_blank" rel="noopener"
+                  >brana.ht</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p class="mb-1">
+            Projet universitaire sur Prestige · Université Quisqueya · 2026
+          </p>
+          <p class="mb-0 small">
+            L'abus d'alcool est dangereux pour la santé. À consommer avec
+            modération.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/projects.js"></script>
+  </body>
+</html>

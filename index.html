@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="fr" data-bs-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Prestige, la bière emblématique d'Haïti brassée à Port-au-Prince par la BRANA."
+    />
+    <title>Prestige | Brasserie Nationale d'Haïti</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8D%BA%3C/text%3E%3C/svg%3E"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">PRESTIGE<span>.</span></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-label="Menu" aria-controls="navbarNav" aria-expanded="false"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto me-4">
+            <li class="nav-item">
+              <a aria-current="page" class="nav-link active" href="index.html">Accueil</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">À propos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="services.html">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="projects.html">Projets</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Changer de thème"
+          >
+            <i class="bi bi-moon-fill" id="themeIcon"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero-section">
+      <div class="hero-bg">
+        <div class="grid-pattern"></div>
+        <div class="hero-gradient-orb orb-1"></div>
+        <div class="hero-gradient-orb orb-2"></div>
+        <div class="hero-gradient-orb orb-3"></div>
+      </div>
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <div class="hero-content">
+              <span class="hero-tag"
+                ><i class="bi bi-circle-fill"></i> Brassée à Port-au-Prince</span
+              >
+              <h1 class="hero-title">
+                La <span class="highlight">fierté</span> d'Haïti dans chaque
+                bouteille
+              </h1>
+              <p class="hero-subtitle">
+                Prestige accompagne les fêtes, les rencontres et les grands
+                moments des Haïtiens. Une bière lager, un savoir-faire local,
+                une identité nationale.
+              </p>
+              <div class="d-flex gap-3 flex-wrap">
+                <a href="about.html" class="btn btn-primary-custom"
+                  >Notre histoire <i class="bi bi-arrow-right ms-2"></i
+                ></a>
+                <a href="contact.html" class="btn btn-outline-custom"
+                  >Nous contacter</a
+                >
+              </div>
+              <div class="hero-stats">
+                <div class="stat-item">
+                  <h3>1973</h3>
+                  <p>Création de la BRANA</p>
+                </div>
+                <div class="stat-item">
+                  <h3>1976</h3>
+                  <p>Lancement de Prestige</p>
+                </div>
+                <div class="stat-item">
+                  <h3>5,6 %</h3>
+                  <p>Alcool par volume</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="hero-visual">
+              <div class="hero-image-container">
+                <img
+                  src="images/hero.jpg"
+                  alt="Bouteille de bière Prestige"
+                  class="hero-image"
+                  onerror="this.style.display = 'none'"
+                />
+              </div>
+              <div class="floating-card floating-card-1">
+                <div class="floating-card-icon green">
+                  <i class="bi bi-trophy-fill"></i>
+                </div>
+                <h6>Or &ndash; World Beer Cup</h6>
+                <p>Lager américaine, 2000</p>
+              </div>
+              <div class="floating-card floating-card-2">
+                <div class="floating-card-icon orange">
+                  <i class="bi bi-globe-americas"></i>
+                </div>
+                <h6>Exportée depuis 2005</h6>
+                <p>Canada &amp; États-Unis</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pourquoi Prestige -->
+    <section>
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Pourquoi Prestige</span>
+          <h2 class="section-title">Une bière, une identité</h2>
+          <p class="section-subtitle">
+            Ce qui fait de Prestige un symbole de la culture haïtienne.
+          </p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6 reveal reveal-delay-1">
+            <div class="service-card">
+              <div class="service-icon"><i class="bi bi-award"></i></div>
+              <h4>Qualité reconnue</h4>
+              <p>
+                Une lager brassée selon des standards rigoureux et primée à
+                l'international.
+              </p>
+              <a href="about.html" class="service-link"
+                >En savoir plus <i class="bi bi-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 reveal reveal-delay-2">
+            <div class="service-card">
+              <div class="service-icon"><i class="bi bi-flag"></i></div>
+              <h4>Fierté nationale</h4>
+              <p>
+                Un emblème haïtien aux couleurs du pays, présent dans les fêtes
+                et la diaspora.
+              </p>
+              <a href="projects.html" class="service-link"
+                >Nos événements <i class="bi bi-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 reveal reveal-delay-3">
+            <div class="service-card">
+              <div class="service-icon"><i class="bi bi-people"></i></div>
+              <h4>Convivialite</h4>
+              <p>
+                Toujours là pour les moments de partage entre amis, en famille
+                et en communauté.
+              </p>
+              <a href="services.html" class="service-link"
+                >Nos services <i class="bi bi-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Carrousel -->
+    <section class="process-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Galerie</span>
+          <h2 class="section-title">Moments Prestige</h2>
+        </div>
+        <div
+          id="momentsCarousel"
+          class="carousel slide carousel-fade moments-carousel reveal"
+          data-bs-ride="carousel"
+        >
+          <div class="carousel-indicators">
+            <button
+              type="button"
+              data-bs-target="#momentsCarousel"
+              data-bs-slide-to="0"
+              class="active"
+              aria-label="Slide 1"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#momentsCarousel"
+              data-bs-slide-to="1"
+              aria-label="Slide 2"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#momentsCarousel"
+              data-bs-slide-to="2"
+              aria-label="Slide 3"
+            ></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item moment-slide moment-1 active">
+              <div class="moment-caption">
+                <h3>Entre amis</h3>
+                <p>
+                  Une bière fraîche pour les retrouvailles et les bons moments.
+                </p>
+              </div>
+            </div>
+            <div class="carousel-item moment-slide moment-2">
+              <div class="moment-caption">
+                <h3>En musique</h3>
+                <p>
+                  Concerts, soirées et festivals : Prestige fait vibrer la scène
+                  haïtienne.
+                </p>
+              </div>
+            </div>
+            <div class="carousel-item moment-slide moment-3">
+              <div class="moment-caption">
+                <h3>En fête</h3>
+                <p>Carnaval, célébrations et grands rendez-vous nationaux.</p>
+              </div>
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#momentsCarousel"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon"></span
+            ><span class="visually-hidden">Précédent</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#momentsCarousel"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon"></span
+            ><span class="visually-hidden">Suivant</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-content reveal">
+          <h2>Une question, un partenariat ?</h2>
+          <p>
+            Préparez votre message et relisez-le avant de l’envoyer.
+          </p>
+          <a href="contact.html" class="btn btn-primary-custom"
+            >Contactez-nous <i class="bi bi-arrow-right ms-2"></i
+          ></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="footer-brand">PRESTIGE<span>.</span></div>
+            <p class="footer-text">
+              La bière emblématique d'Haïti, brassée à Port-au-Prince par la
+              Brasserie Nationale d'Haïti (BRANA).
+            </p>
+          </div>
+          <div class="col-lg-2 col-md-4">
+            <h6 class="footer-title">Navigation</h6>
+            <ul class="footer-links">
+              <li><a href="index.html">Accueil</a></li>
+              <li><a href="about.html">À propos</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="projects.html">Projets</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-4">
+            <h6 class="footer-title">Nos services</h6>
+            <ul class="footer-links">
+              <li><a href="services.html">Production</a></li>
+              <li><a href="services.html">Distribution</a></li>
+              <li><a href="services.html">Événements</a></li>
+              <li><a href="services.html">Export</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-4">
+            <h6 class="footer-title">Contact</h6>
+            <ul class="footer-links">
+              <li><i class="bi bi-geo-alt me-2"></i>Port-au-Prince, Haïti</li>
+              <li>
+                <i class="bi bi-globe me-2"></i
+                ><a href="https://www.brana.ht" target="_blank" rel="noopener"
+                  >brana.ht</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p class="mb-1">
+            Projet universitaire sur Prestige · Université Quisqueya · 2026
+          </p>
+          <p class="mb-0 small">
+            L'abus d'alcool est dangereux pour la santé. À consommer avec
+            modération.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

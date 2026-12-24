@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="fr" data-bs-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Contactez la Brasserie Nationale d'Haïti / Prestige."
+    />
+    <title>Contact | Prestige</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8D%BA%3C/text%3E%3C/svg%3E"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top scrolled">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">PRESTIGE<span>.</span></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-label="Menu" aria-controls="navbarNav" aria-expanded="false"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto me-4">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Accueil</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">À propos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="services.html">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="projects.html">Projets</a>
+            </li>
+            <li class="nav-item">
+              <a aria-current="page" class="nav-link active" href="contact.html">Contact</a>
+            </li>
+          </ul>
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Changer de thème"
+          >
+            <i class="bi bi-moon-fill" id="themeIcon"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <section class="page-header">
+      <div class="container">
+        <span class="section-tag">Contact</span>
+        <h1 class="page-title">Parlons ensemble</h1>
+        <p class="page-subtitle">
+          Une question, une commande ou un partenariat ? Écrivez-nous.
+        </p>
+      </div>
+    </section>
+
+    <section class="contact-page">
+      <div class="container">
+        <div class="contact-wrapper reveal">
+          <div class="contact-info">
+            <h3>Restons en contact</h3>
+            <p>
+              Ce site est un projet universitaire. Les coordonnées sont données à titre d’exemple.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-item">
+                <div class="contact-item-icon">
+                  <i class="bi bi-geo-alt-fill"></i>
+                </div>
+                <div>
+                  <h6>Adresse</h6>
+                  <p>Avenue Haïlé Selassie, Port-au-Prince, Haïti</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-item-icon">
+                  <i class="bi bi-envelope-fill"></i>
+                </div>
+                <div>
+                  <h6>Email</h6>
+                  <p>contact@Prestige.ht</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-item-icon">
+                  <i class="bi bi-telephone-fill"></i>
+                </div>
+                <div>
+                  <h6>Téléphone</h6>
+                  <p>+509 38219817</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-item-icon">
+                  <i class="bi bi-clock-fill"></i>
+                </div>
+                <div>
+                  <h6>Horaires</h6>
+                  <p>Lundi &ndash; Vendredi : 8h &ndash; 17h</p>
+                </div>
+              </div>
+            </div>
+            <div class="social-links">
+              <a
+                href="https://www.brana.ht"
+                target="_blank"
+                rel="noopener"
+                class="social-link"
+                aria-label="Site web"
+                ><i class="bi bi-globe"></i
+              ></a>
+              <a
+                href="https://www.facebook.com"
+                target="_blank"
+                rel="noopener"
+                class="social-link"
+                aria-label="Facebook"
+                ><i class="bi bi-facebook"></i
+              ></a>
+              <a
+                href="https://www.instagram.com"
+                target="_blank"
+                rel="noopener"
+                class="social-link"
+                aria-label="Instagram"
+                ><i class="bi bi-instagram"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="contact-form-wrapper">
+            <form id="contactForm" method="post">
+              <p class="form-note">Vérifiez le message ici, puis envoyez-le depuis votre messagerie.</p>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="firstName">Prénom</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="firstName" autocomplete="given-name"
+                    aria-describedby="firstNameError"
+                    name="prenom"
+                    required
+                  />
+                  <small class="field-error" id="firstNameError" aria-live="polite"></small>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="lastName">Nom</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="lastName" autocomplete="family-name"
+                    aria-describedby="lastNameError"
+                    name="nom"
+                    required
+                  />
+                  <small class="field-error" id="lastNameError" aria-live="polite"></small>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="email">Email</label>
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="email" autocomplete="email"
+                    aria-describedby="emailError"
+                    name="email"
+                    required
+                  />
+                  <small class="field-error" id="emailError" aria-live="polite"></small>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="sujet">Sujet</label>
+                  <select class="form-select" id="sujet" name="sujet">
+                    <option>Question générale</option>
+                    <option>Commande / distribution</option>
+                    <option>Partenariat / événement</option>
+                    <option>Autre</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="message">Message</label>
+                  <small id="messageCount">0 / 500</small>
+                  <textarea
+                    class="form-control"
+                    id="message" autocomplete="off"
+                    aria-describedby="messageError messageCount"
+                    name="message"
+                    rows="4" maxlength="500"
+                    required
+                  ></textarea>
+                  <small class="field-error" id="messageError" aria-live="polite"></small>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn-submit">
+                    Aperçu du message <i class="bi bi-arrow-right ms-1"></i>
+                  </button>
+                </div>
+              </div>
+            </form>
+            <div id="preview" hidden>
+              <h3 tabindex="-1">Aperçu du message</h3>
+              <p id="draft"></p>
+              <p class="form-note">Aucun message envoyé. Choisissez le destinataire dans votre messagerie.</p>
+              <a id="openMail" class="btn-submit d-block text-center text-decoration-none">Ouvrir ma messagerie</a>
+              <button type="button" id="editDraft" class="btn btn-outline-custom mt-3">Modifier</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Carte -->
+    <section class="map-section">
+      <div class="container">
+        <div class="map-wrapper ratio ratio-21x9">
+          <iframe
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-72.36%2C18.51%2C-72.27%2C18.58&amp;layer=mapnik"
+            style="border: 0"
+            loading="lazy"
+            title="Carte de Port-au-Prince"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">FAQ</span>
+          <h2 class="section-title">Questions fréquentes</h2>
+        </div>
+        <div class="accordion mx-auto" id="faqAcc" style="max-width: 800px">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faq1"
+              >
+                Qui produit la bière Prestige ?
+              </button>
+            </h2>
+            <div
+              id="faq1"
+              class="accordion-collapse collapse show"
+              data-bs-parent="#faqAcc"
+            >
+              <div class="accordion-body">
+                Prestige est brassée à Port-au-Prince par la Brasserie Nationale
+                d'Haïti (BRANA).
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faq2"
+              >
+                Quelle est la teneur en alcool de Prestige ?
+              </button>
+            </h2>
+            <div
+              id="faq2"
+              class="accordion-collapse collapse"
+              data-bs-parent="#faqAcc"
+            >
+              <div class="accordion-body">
+                Prestige est une lager à 5,6 % d'alcool par volume.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faq3"
+              >
+                Prestige est-elle disponible à l'étranger ?
+              </button>
+            </h2>
+            <div
+              id="faq3"
+              class="accordion-collapse collapse"
+              data-bs-parent="#faqAcc"
+            >
+              <div class="accordion-body">
+                Oui, elle est exportée depuis 2005 vers certaines villes du
+                Canada et des États-Unis.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faq4"
+              >
+                Comment devenir distributeur ou partenaire ?
+              </button>
+            </h2>
+            <div
+              id="faq4"
+              class="accordion-collapse collapse"
+              data-bs-parent="#faqAcc"
+            >
+              <div class="accordion-body">
+                Préparez votre message dans le formulaire en choisissant le
+                sujet « Partenariat / événement ».
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="footer-brand">PRESTIGE<span>.</span></div>
+            <p class="footer-text">
+              La bière emblématique d'Haïti, brassée à Port-au-Prince par la
+              Brasserie Nationale d'Haïti (BRANA).
+            </p>
+          </div>
+          <div class="col-lg-2 col-md-4">
+            <h6 class="footer-title">Navigation</h6>
+            <ul class="footer-links">
+              <li><a href="index.html">Accueil</a></li>
+              <li><a href="about.html">À propos</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="projects.html">Projets</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-4">
+            <h6 class="footer-title">Nos services</h6>
+            <ul class="footer-links">
+              <li><a href="services.html">Production</a></li>
+              <li><a href="services.html">Distribution</a></li>
+              <li><a href="services.html">Événements</a></li>
+              <li><a href="services.html">Export</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-4">
+            <h6 class="footer-title">Contact</h6>
+            <ul class="footer-links">
+              <li><i class="bi bi-geo-alt me-2"></i>Port-au-Prince, Haïti</li>
+              <li>
+                <i class="bi bi-globe me-2"></i
+                ><a href="https://www.brana.ht" target="_blank" rel="noopener"
+                  >brana.ht</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p class="mb-1">
+            Projet universitaire sur Prestige · Université Quisqueya · 2026
+          </p>
+          <p class="mb-0 small">
+            L'abus d'alcool est dangereux pour la santé. À consommer avec
+            modération.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+  </body>
+</html>
